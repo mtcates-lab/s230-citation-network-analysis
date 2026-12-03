@@ -10,7 +10,7 @@ These checks use search patterns and the recorded lead list. A full citation inv
 
 ## Outcome evidence
 
-Checked all 51 issue records underlying the resolved § 230(c)(1) comparison. Each recorded excerpt appears in its cited working-text range and within the controlling opinion window. The check normalizes casing, punctuation and spacing in the excerpts. See `c1_outcome_source_checks.csv` for the locators.
+Checked all 50 issue records underlying the resolved § 230(c)(1) comparison. Each recorded excerpt appears in its cited working-text range and within the controlling opinion window. The check normalizes casing, punctuation and spacing in the excerpts. See `c1_outcome_source_checks.csv` for the locators.
 
 Reviewed the five mixed outcomes against the controlling passages. Roommates.com distinguishes required answers and matching from free-form comments. Barnes distinguishes negligent undertaking from promissory estoppel. Calise distinguishes noncontract duties from duties created by Meta’s promises. Bride distinguishes product-liability theories from alleged misrepresentations. Doe 1 v. Twitter distinguishes claims based on monitoring or editorial decisions from reporting duties that can operate independently of those functions.
 
