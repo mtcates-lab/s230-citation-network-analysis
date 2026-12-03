@@ -1,7 +1,7 @@
 {
   "dataset": "s230-appellate-56",
   "opinions": 56,
-  "issues": 75,
+  "issues": 78,
   "passage_records": 825,
   "passage_coding_status": {
     "Coded": 823,
@@ -891,8 +891,8 @@
     "scikit-learn": "1.8.0"
   },
   "input_sha256": {
-    "data/included_opinions.csv": "29c598cf1138645f049ca3e27e4d1cc3d9ac8154476c91389196a945d93387ab",
-    "data/issues.csv": "315c4bf93da0ba16e19c1bd1acf84692e32646f13411b14d0f63d68fae20306f",
+    "data/included_opinions.csv": "fb5b67d027efdc321a2ff95ec9ea0a2299d82b33ff8cbb62f3b1dd7641ad3b42",
+    "data/issues.csv": "cd4e9c7fb04bc7c2bbd717f5f7a97485511cd08fe9033a3b91bb05b0868e9495",
     "data/fosta.csv": "87cd3071de9245ebeb844c4fd4c32f2ac8b641ee712736e3772adf1ea1ada8d1",
     "data/citation_passages.csv": "4a75469435b90b92fb3bfc779c26926db426c7ef50163cd3329294b7b979a0b2",
     "data/citation_pairs.csv": "054644f2ed2e7eacd4cb4b19dec59078a4d0194617114611daa3f8a4fcc35a0a",
@@ -989,7 +989,7 @@
     "validation/c1_outcome_source_checks.csv": "7735afc83ec6a7412b2d031163ce337c389cd5fae8d3fe91b54fb4403ede992d",
     "validation/candidate_screening.csv": "aede949bffa71835b8be84d3556b5e50f34141bb79078dcd46fe6265e0bb60f8",
     "validation/citation_sample_checks.csv": "2f04db01a6a9262a203be2c992256b02420aadfde096e7e930e380a3c8b84a77",
-    "validation/coding_checks.md": "4c1a9159166abd0e683298f60821b23468846c18146281d9206486bee93f65d1",
+    "validation/coding_checks.md": "80d740c66ab26af0b837b8219e2c7da6235d8ee5216d5569a00460564d8b166c",
     "validation/discovery_provenance.csv": "f2695e65c56e33ad0d930df43d4abda5de937e0637feb6780756cc1e53f21cee",
     "validation/edge_boundary_checks.csv": "b141b4ea385bdb3b30cf48e20c8053829d56b3beab2e6ce53f81fbf82925b691",
     "validation/lexis_appellate_screening.csv": "5b24a037267b5c4580a46e9daffeb2b429d0c1df427e70a392bcf587dd10ba2b",
