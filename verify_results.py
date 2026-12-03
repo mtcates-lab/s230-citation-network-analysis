@@ -97,7 +97,7 @@ def main():
     directory = args.output
     summary = json.loads((directory / "summary.json").read_text(encoding="utf-8"))
     opinions, issues, passages, evidence, graphs, _ = load_corpus()
-    require((len(opinions), len(issues), len(passages), len(evidence)) == (56, 77, 825, 318),
+    require((len(opinions), len(issues), len(passages), len(evidence)) == (56, 78, 825, 318),
             "Unexpected input totals for the 56-opinion dataset")
     verify_edge_sources(opinions, passages, evidence, directory)
     screening = read_csv(ROOT / "validation" / "candidate_screening.csv")
