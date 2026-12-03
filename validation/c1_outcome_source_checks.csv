@@ -2,7 +2,6 @@ issue_id,reporter_pinpoint,source_file,source_lines,recorded_result,excerpt_loca
 S230-001-I01,"129 F.3d 327, 330–34",sources/controlling/combined_opinions.txt,97–98,B,yes,yes
 S230-002-I01,"206 F.3d 980, 984–86",sources/controlling/combined_opinions.txt,518–519,B,yes,yes
 S230-003-I01,"318 F.3d 465, 470–71",sources/controlling/combined_opinions.txt,837–838,B,yes,yes
-S230-003-I02,"318 F.3d 465, 471",sources/controlling/combined_opinions.txt,862–870,B,yes,yes
 S230-005-I01,"339 F.3d 1119, 1123–25",sources/controlling/combined_opinions.txt,4486–4487,B,yes,yes
 S230-006-I01,"478 F.3d 413, 418–22",sources/controlling/combined_opinions.txt,4863–4864,B,yes,yes
 S230-008-I01,"521 F.3d 1157, 1164–73",sources/controlling/combined_opinions.txt,7671–7675,N,yes,yes
