@@ -6,7 +6,7 @@ A computational analysis of the federal appellate citation network for 47 U.S.C.
 
 This repository contains the data, Python code, and documentation for a citation network analysis of 56 published federal appellate opinions. The study uses two directed graphs. The baseline records citations the court uses in its own discussion. The § 230 graph keeps links with at least one passage used in statutory reasoning. A 43-opinion comparison limits the case set to independently decided § 230(c)(1) publisher or third-party-source questions.
 
-The current dataset contains 77 coded issues and 823 coded citation passages. The search scope includes published opinions from the courts of appeals and the Supreme Court. This release includes 56 court-of-appeals opinions and no Supreme Court opinion from the screened candidate set. The 56 included opinions match all 56 eligible opinions identified in the captured Shepard’s appellate records. See the [coverage audit](validation/lexis_coverage.md) for the reference set and its limits.
+The current dataset contains 78 coded issues and 823 coded citation passages. The search scope includes published opinions from the courts of appeals and the Supreme Court. This release includes 56 court-of-appeals opinions and no Supreme Court opinion from the screened candidate set. The 56 included opinions match all 56 eligible opinions identified in the captured Shepard’s appellate records. See the [coverage audit](validation/lexis_coverage.md) for the reference set and its limits.
 
 ## Key findings
 
