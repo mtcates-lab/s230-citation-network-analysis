@@ -1,3 +1,4 @@
+[codebook.md](https://github.com/user-attachments/files/36133178/codebook.1.md)
 # Codebook
 
 ## Identifiers and missing fields
@@ -9,7 +10,9 @@
 | Field | Definition |
 | --- | --- |
 | `opinion_id`, `case_name` | Project identifier and operative caption |
-| `circuit`, `decision_date` | Issuing court code and operative date used in the graph |
+| `circuit` | Issuing court code |
+| `decision_date` | Filing or amendment date associated with the operative opinion used for coding. The current analysis uses this field for graph chronology. |
+| `original_filing_date` | Verified date of the earlier published version when the coded opinion is an amendment or a superseding panel opinion. Blank when no earlier date is recorded. An earlier panel opinion superseded by an en banc opinion is documented in the screening ledger. |
 | `reporter_citation`, `courtlistener_cluster_id` | Operative reporter and recorded CourtListener identifier where available |
 | `inclusion_reason`, `screening_pinpoint` | Reason for inclusion and supporting reporter locator |
 | `text_source`, `source_lines`, `source_url` | Working source, line range, and location of the opinion copy |
@@ -79,6 +82,9 @@ The first column of `courtlistener_candidates.tsv` is an unlabeled CourtListener
 | `supporting_passage_or_metadata` | Source excerpt, concise paraphrase, or identified metadata |
 | `subsection`, `section_230_result` | Relevant statutory scope and result |
 | `verified_decision_date`, `verified_reporter_citation` | Corrected operative metadata when needed to resolve a date, reporter, or version conflict. Original export fields stay unchanged |
+| `date` | Filing date as listed in the candidate export |
+| `original_filing_date` | Verified earlier filing date from the inclusion table, where recorded for the linked opinion |
+| `decision_date` | Operative date of the included opinion linked to this candidate, where recorded for version history |
 
 Original export fields remain unchanged. A missing bundled evidence file does not remove the public source URL or supporting pinpoint. Mechanical match status is separate from the screening decision: an alias can lack an exact ID match while its eligibility is settled. Dart and Children’s Health Defense are integrated in the opinion, issue, and citation tables.
 
