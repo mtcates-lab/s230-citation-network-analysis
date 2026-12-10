@@ -1,4 +1,3 @@
-[codebook.md](https://github.com/user-attachments/files/36133178/codebook.1.md)
 # Codebook
 
 ## Identifiers and missing fields
